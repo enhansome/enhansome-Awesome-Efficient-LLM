@@ -15,7 +15,7 @@
             "id": 964653555,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-20T07:11:41Z",
+            "last_commit": "2026-12-01T01:46:41Z",
             "open_issues": 0,
             "owner": "fscdc",
             "repo": "Awesome-Efficient-Reasoning-Models",
@@ -44,7 +44,7 @@
                     "id": 964653555,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-10-20T07:11:41Z",
+                    "last_commit": "2026-12-01T01:46:41Z",
                     "open_issues": 0,
                     "owner": "fscdc",
                     "repo": "Awesome-Efficient-Reasoning-Models",
@@ -718,7 +718,7 @@
                 "open_issues": 27,
                 "owner": "IST-DASLab",
                 "repo": "gptq",
-                "stars": 2402,
+                "stars": 2404,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -895,7 +895,7 @@
                 "open_issues": 385,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42541,
+                "stars": 42566,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -916,7 +916,7 @@
                 "open_issues": 21,
                 "owner": "SqueezeAILab",
                 "repo": "SqueezeLLM",
-                "stars": 724,
+                "stars": 723,
                 "topics": [
                   "efficient-inference",
                   "large-language-models",
@@ -1127,7 +1127,7 @@
                 "id": 160988469,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T22:35:01Z",
+                "last_commit": "2026-12-01T03:56:12Z",
                 "open_issues": 252,
                 "owner": "flexflow",
                 "repo": "flexflow-train",
@@ -1152,7 +1152,7 @@
                 "open_issues": 52,
                 "owner": "mit-han-lab",
                 "repo": "streaming-llm",
-                "stars": 7272,
+                "stars": 7271,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1173,7 +1173,7 @@
                 "open_issues": 104,
                 "owner": "SafeAILab",
                 "repo": "EAGLE",
-                "stars": 2586,
+                "stars": 2588,
                 "topics": [
                   "large-language-models",
                   "llm-inference",
@@ -1314,7 +1314,7 @@
                 "open_issues": 15,
                 "owner": "mit-han-lab",
                 "repo": "duo-attention",
-                "stars": 544,
+                "stars": 545,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1813,11 +1813,11 @@
                 "id": 663368311,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T01:23:48Z",
-                "open_issues": 125,
+                "last_commit": "2026-11-30T16:45:51Z",
+                "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6890,
+                "stars": 6903,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1855,11 +1855,11 @@
                 "id": 663368311,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-24T01:23:48Z",
-                "open_issues": 125,
+                "last_commit": "2026-11-30T16:45:51Z",
+                "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6890,
+                "stars": 6903,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -2277,7 +2277,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-05-18T13:33:13Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "ZongqianLi",
                 "repo": "Prompt-Compression-Survey",
                 "stars": 36,
@@ -2295,7 +2295,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:15:22.823Z",
+    "last_updated": "2026-12-01T09:36:20.007Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list for Efficient Large Language Models",
@@ -2304,7 +2304,7 @@
       "language": "Python",
       "license": null,
       "last_commit": "2025-06-17T02:35:25Z",
-      "open_issues": 13,
+      "open_issues": 14,
       "owner": "horseee",
       "repo": "Awesome-Efficient-LLM",
       "stars": 2052,
