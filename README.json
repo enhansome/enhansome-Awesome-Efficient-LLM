@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "fscdc",
             "repo": "Awesome-Efficient-Reasoning-Models",
-            "stars": 325,
+            "stars": 326,
             "topics": [
               "chain-of-thought",
               "compression",
@@ -48,7 +48,7 @@
                     "open_issues": 0,
                     "owner": "fscdc",
                     "repo": "Awesome-Efficient-Reasoning-Models",
-                    "stars": 325,
+                    "stars": 326,
                     "topics": [
                       "chain-of-thought",
                       "compression",
@@ -112,7 +112,7 @@
                 "open_issues": 64,
                 "owner": "horseee",
                 "repo": "LLM-Pruner",
-                "stars": 1145,
+                "stars": 1146,
                 "topics": [
                   "baichuan",
                   "bloom",
@@ -739,7 +739,7 @@
                 "open_issues": 74,
                 "owner": "mit-han-lab",
                 "repo": "smoothquant",
-                "stars": 1709,
+                "stars": 1708,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -760,7 +760,7 @@
                 "open_issues": 197,
                 "owner": "mit-han-lab",
                 "repo": "llm-awq",
-                "stars": 3669,
+                "stars": 3675,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -781,7 +781,7 @@
                 "open_issues": 33,
                 "owner": "OpenGVLab",
                 "repo": "OmniQuant",
-                "stars": 971,
+                "stars": 972,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -892,10 +892,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-07-27T05:52:06Z",
-                "open_issues": 385,
+                "open_issues": 387,
                 "owner": "microsoft",
                 "repo": "BitNet",
-                "stars": 42566,
+                "stars": 42589,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1013,7 +1013,7 @@
                 "open_issues": 0,
                 "owner": "enyac-group",
                 "repo": "Quamba",
-                "stars": 70,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1055,7 +1055,7 @@
                 "open_issues": 15,
                 "owner": "Vahe1994",
                 "repo": "AQLM",
-                "stars": 1332,
+                "stars": 1333,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1127,11 +1127,11 @@
                 "id": 160988469,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T03:56:12Z",
-                "open_issues": 252,
+                "last_commit": "2026-12-02T09:55:34Z",
+                "open_issues": 253,
                 "owner": "flexflow",
                 "repo": "flexflow-train",
-                "stars": 1901,
+                "stars": 1902,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1152,7 +1152,7 @@
                 "open_issues": 52,
                 "owner": "mit-han-lab",
                 "repo": "streaming-llm",
-                "stars": 7271,
+                "stars": 7272,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1173,7 +1173,7 @@
                 "open_issues": 104,
                 "owner": "SafeAILab",
                 "repo": "EAGLE",
-                "stars": 2588,
+                "stars": 2587,
                 "topics": [
                   "large-language-models",
                   "llm-inference",
@@ -1314,7 +1314,7 @@
                 "open_issues": 15,
                 "owner": "mit-han-lab",
                 "repo": "duo-attention",
-                "stars": 545,
+                "stars": 546,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1533,7 +1533,7 @@
                 "open_issues": 14,
                 "owner": "mbzuai-oryx",
                 "repo": "MobiLlama",
-                "stars": 671,
+                "stars": 672,
                 "topics": [
                   "efficient-llm",
                   "llm",
@@ -1578,7 +1578,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-07-10T12:57:48Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "microsoft",
                 "repo": "SeerAttention",
                 "stars": 224,
@@ -1786,7 +1786,7 @@
                 "open_issues": 5,
                 "owner": "snu-mllab",
                 "repo": "KVzip",
-                "stars": 230,
+                "stars": 232,
                 "topics": [
                   "kv-cache-compression",
                   "large-language-models"
@@ -1817,7 +1817,7 @@
                 "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6903,
+                "stars": 6928,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -1859,7 +1859,7 @@
                 "open_issues": 126,
                 "owner": "microsoft",
                 "repo": "LLMLingua",
-                "stars": 6903,
+                "stars": 6928,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:54:48.977Z"
@@ -2295,7 +2295,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:36:20.007Z",
+    "last_updated": "2026-12-02T16:26:41.020Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list for Efficient Large Language Models",
